@@ -1,0 +1,15 @@
+consulta=input("Ingrese nombre de artista, pelicula o serie: ").lower()
+match consulta:
+    case "incepcion":
+        info="Inception es una película de ciencia ficción dirigida por Christopher Nolan, estrenada en 2010."
+    case "beatles":
+        info="The Beatles fue una banda de rock británica formada en Liverpool en 1960."
+    case "rick and morty":
+        info="Rick and Morty es una serie de televisión de animación para adultos creada por Justin Roiland y Dan Harmon, estrenada en 2013."   
+    case "stranger things":
+        info="Stranger Things es una serie de televisión de ciencia ficción y terror creada por los hermanos Duffer, estrenada en 2016."
+    case "avengers":
+        info="Avengers es una serie de películas de superhéroes basada en los personajes de Marvel Comics, estrenada en 2012."
+    case _:
+        info="Lo siento, no tengo información sobre ese artista, película o serie."
+print(consulta+info)
